@@ -1,0 +1,251 @@
+.download {
+  padding: 96px 0;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.download__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.download__left {}
+.download__left .label-chip { color: var(--green); }
+
+.download__title {
+  font-size: clamp(28px, 3.6vw, 42px);
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+}
+.download__desc {
+  font-size: 17px;
+  color: var(--ink-muted);
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+
+/* Store buttons */
+.download__stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.store-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg);
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s, background 0.2s, transform 0.15s, box-shadow 0.15s;
+  text-decoration: none;
+  min-width: 170px;
+}
+.store-btn:hover {
+  border-color: var(--green);
+  background: var(--green-pale2);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.store-btn.primary {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.store-btn.primary:hover {
+  background: var(--ink-mid);
+  border-color: var(--ink-mid);
+  background: #111;
+}
+
+.store-icon { font-size: 28px; flex-shrink: 0; }
+.store-icon.invert { filter: invert(1); }
+
+.store-text { text-align: left; }
+.store-text small {
+  display: block;
+  font-size: 11px;
+  color: var(--ink-faint);
+  font-weight: 500;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+.store-btn.primary .store-text small { color: rgba(255,255,255,0.6); }
+.store-text strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.store-btn.primary .store-text strong { color: white; }
+
+/* APK direct */
+.download__apk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+}
+.apk-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  color: var(--green); font-weight: 700; text-decoration: none;
+  font-size: 13.5px;
+  transition: gap 0.2s;
+}
+.apk-link:hover { gap: 8px; }
+
+/* Permissions list */
+.download__perms {
+  margin-top: 36px;
+  padding-top: 36px;
+  border-top: 1px solid var(--border);
+}
+.perms-title { font-size: 12px; font-weight: 700; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
+.perms-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.perm-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 13.5px;
+}
+.perm-icon { font-size: 18px; flex-shrink: 0; }
+.perm-text strong { display: block; font-size: 13px; font-weight: 700; color: var(--ink); }
+.perm-text span   { font-size: 12px; color: var(--ink-faint); }
+
+/* Right visual */
+.download__right {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+/* Real photo behind phone */
+.download__photo-bg {
+  position: absolute;
+  top: -24px; left: -32px; right: -32px; bottom: -24px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  z-index: 0;
+}
+.download__photo-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.18;
+  filter: grayscale(30%);
+}
+.download__photo-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, var(--bg-subtle) 0%, transparent 60%);
+}
+
+.phone-mockup {
+  width: 240px;
+  background: var(--ink);
+  border-radius: 36px;
+  padding: 14px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.25), 0 0 0 1px rgba(255,255,255,0.05);
+  position: relative;
+  animation: float 5s ease-in-out infinite;
+}
+
+.phone-notch {
+  width: 60px; height: 20px;
+  background: #000;
+  border-radius: 50px;
+  margin: 0 auto 10px;
+}
+
+.phone-screen {
+  background: var(--bg);
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.phone-header {
+  background: var(--green);
+  padding: 14px 16px 10px;
+}
+.phone-header-brand { font-size: 13px; font-weight: 800; color: white; margin-bottom: 2px; }
+.phone-header-sub   { font-size: 11px; color: rgba(255,255,255,0.7); }
+
+.phone-body { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+
+.phone-metric {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.pm-label { font-size: 11px; color: var(--ink-faint); margin-bottom: 3px; }
+.pm-val   { font-size: 17px; font-weight: 800; color: var(--ink); line-height: 1; }
+.pm-badge { font-size: 10px; font-weight: 700; color: var(--green); background: var(--green-pale); padding: 2px 7px; border-radius: 50px; }
+
+.phone-bill-row {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 10px;
+}
+.pb-av { width: 28px; height: 28px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; color: white; flex-shrink:0; }
+.pb-name { font-size: 12px; font-weight: 600; color: var(--ink); }
+.pb-amt  { font-size: 12px; font-weight: 700; color: var(--ink); margin-left: auto; }
+
+.phone-cta {
+  background: var(--green); border: none; border-radius: var(--radius);
+  color: white; font-size: 13px; font-weight: 700; padding: 11px;
+  font-family: 'Inter', sans-serif; cursor: pointer; text-align: center;
+}
+
+/* Version badge */
+.version-badge {
+  position: absolute;
+  top: -16px;
+  right: -20px;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+}
+
+.platform-badge {
+  position: absolute;
+  bottom: 10px;
+  left: -24px;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .download__inner { grid-template-columns: 1fr; gap: 48px; }
+  .download__right { order: -1; }
+  .download { padding: 64px 0; }
+  .perms-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .download__stores { flex-direction: column; }
+  .store-btn { min-width: unset; width: 100%; }
+}

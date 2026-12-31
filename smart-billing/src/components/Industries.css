@@ -1,0 +1,66 @@
+.industries {
+  padding: 96px 0;
+  background: var(--bg-subtle);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.industries__header { margin-bottom: 48px; }
+
+.industries__tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.ind-tab {
+  display: flex; align-items: center; gap: 8px;
+  padding: 11px 20px;
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  background: var(--bg);
+  font-size: 15px; font-weight: 600; color: var(--ink-muted);
+  cursor: pointer; font-family: 'Inter', sans-serif;
+  transition: all 0.15s;
+}
+.ind-tab:hover { border-color: var(--green); color: var(--green); background: var(--green-pale2); }
+.ind-tab.active { border-color: var(--green); color: var(--green-dark); background: var(--green-pale); }
+
+.industry-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+  padding: 36px;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xl);
+}
+
+.ind-panel__title { font-size: 26px; font-weight: 800; color: var(--ink); margin-bottom: 12px; letter-spacing: -0.02em; }
+.ind-panel__desc  { font-size: 16px; color: var(--ink-muted); line-height: 1.75; margin-bottom: 24px; }
+.ind-checks { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+
+.ind-panel__visual {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ind-vis-head { font-size: 12px; font-weight: 700; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; }
+.ind-vis-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 11px 12px; background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 14px;
+}
+.ind-vis-row span:first-child { color: var(--ink-soft); font-weight: 500; }
+.ind-vis-row span:last-child  { color: var(--ink); font-weight: 700; }
+
+@media (max-width: 860px) {
+  .industry-panel { grid-template-columns: 1fr; gap: 28px; padding: 24px; }
+  .industries { padding: 64px 0; }
+}

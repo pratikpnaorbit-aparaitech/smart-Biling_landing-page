@@ -1,0 +1,76 @@
+.testimonials {
+  padding: 96px 0;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.testimonials__header { margin-bottom: 56px; }
+
+.testi-notice {
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.tn-left p { font-size: 15px; color: var(--ink-muted); line-height: 1.72; margin-bottom: 20px; }
+.tn-left strong { font-size: 17px; font-weight: 700; color: var(--ink); display: block; margin-bottom: 8px; }
+
+.testi-wa-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #25d366; color: white; border: none; border-radius: var(--radius);
+  font-size: 14px; font-weight: 700; padding: 12px 22px;
+  cursor: pointer; font-family: 'Inter', sans-serif;
+  transition: background 0.2s, transform 0.15s;
+}
+.testi-wa-btn:hover { background: #128c7e; transform: translateY(-1px); }
+
+.tn-right { display: flex; flex-direction: column; gap: 12px; }
+
+/* Testimonial cards */
+.testi-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.testi-card {
+  background: var(--bg);
+  padding: 28px 24px;
+  transition: background 0.2s;
+}
+.testi-card:hover { background: var(--green-pale2); }
+
+.testi-stars { font-size: 13px; letter-spacing: 1px; margin-bottom: 14px; }
+
+.testi-quote {
+  font-size: 16px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.testi-author { display: flex; align-items: center; gap: 10px; }
+.testi-av {
+  width: 38px; height: 38px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 800; color: white; flex-shrink: 0;
+}
+.testi-name { font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.2; }
+.testi-role { font-size: 13px; color: var(--ink-faint); }
+
+@media (max-width: 860px) {
+  .testi-notice { grid-template-columns: 1fr; gap: 28px; padding: 28px; }
+  .testi-cards { grid-template-columns: 1fr; }
+  .testimonials { padding: 64px 0; }
+}
